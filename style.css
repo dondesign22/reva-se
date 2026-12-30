@@ -134,6 +134,10 @@ p{margin:0 0 1em}
 .tl-links{margin:0!important;font-size:.88rem}
 .tl-links a{color:var(--navy2);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(0,209,193,.5)}
 .tl-links a:hover{color:var(--teal)}
+.followbox{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:18px;padding:28px 32px;margin-top:1rem}
+.followbox h3{color:#fff;font-size:1.12rem;margin-bottom:.4em}
+.followbox p{color:#c2cfde;margin:0;max-width:640px;font-size:.95rem}
+.followbox .eyebrow{margin-bottom:.6em}
 .partners{margin-top:1rem;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
 .partners h3{font-size:1.02rem;color:var(--navy2)}
 
